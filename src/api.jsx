@@ -7,7 +7,5 @@ export async function GetInfo() {
 
   const data = await result.json();
 
-  console.log(data.products);
-
   return data.products;
 }

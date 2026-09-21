@@ -503,3 +503,37 @@ body {
     font-size: 22px;
   }
 }
+.list {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 30px;
+  margin-bottom: 24px;
+}
+
+.list select {
+  padding: 12px 16px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #111;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.list select:hover {
+  border-color: #666;
+  background: #181818;
+}
+
+.list select:focus {
+  outline: none;
+  border-color: #888;
+}
+.loading {
+  color: #4da6ff;
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 40px;
+  text-shadow: 0 0 10px rgba(77, 166, 255, 0.5);
+}
